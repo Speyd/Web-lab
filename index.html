@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Головна сторінка навчального лендінгу: новини, послуги, переваги." />
-    <title>Лабораторна 4 - Головна</title>
+    <title>Лабораторна 5 - Головна</title>
     <link rel="icon" href="assets/images/favicon.ico" />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -13,7 +13,7 @@
 
     <div class="layout">
       <header class="header">
-        <h1 class="header__title">Лабораторна № 4</h1>
+        <h1 class="header__title">Лабораторна № 5</h1>
         <nav class="nav" aria-label="Головна навігація">
           <a class="nav__link" href="index.html" aria-current="page">Головна</a>
           <a class="nav__link" href="about.html">Про нас</a>
@@ -55,7 +55,11 @@
           <div class="news__list">
             <article class="news-card">
               <figure class="media news-card__media">
-                <img class="media__img" src="assets/images/news.png" alt="Фото зі студентського заходу" width="640" loading="lazy" decoding="async" />
+                <picture>
+                  <source type="image/avif" srcset="assets/images/news.avif" />
+                  <source type="image/webp" srcset="assets/images/news.webp" />
+                  <img class="media__img" src="assets/images/news.jpg" alt="Фото зі студентського заходу" width="960" height="540" loading="lazy" decoding="async" />
+                </picture>
               </figure>
               <h3 class="news-card__title">Старт навчального веб-проєкту</h3>
               <p class="news-card__excerpt">Група розпочала роботу над веб-проєктом, який охопить HTML, CSS, JS та React.</p>
@@ -67,7 +71,11 @@
 
             <article class="news-card">
               <figure class="media news-card__media">
-                <img class="media__img" src="assets/images/news.png" alt="Демонстрація пейджінгу на уроці" width="640" loading="lazy" decoding="async" />
+                <picture>
+                  <source type="image/avif" srcset="assets/images/news.avif" />
+                  <source type="image/webp" srcset="assets/images/news.webp" />
+                  <img class="media__img" src="assets/images/news.jpg" alt="Демонстрація пейджінгу на уроці" width="960" height="540" loading="lazy" decoding="async" />
+                </picture>
               </figure>
               <h3 class="news-card__title">Flexbox + Grid: практика</h3>
               <p class="news-card__excerpt">На четвертій лекції розберемо одновимірний та двовимірний лейаути з практикою.</p>
@@ -79,7 +87,11 @@
 
             <article class="news-card">
               <figure class="media news-card__media">
-                <img class="media__img" src="assets/images/news.png" alt="React" width="640" loading="lazy" decoding="async" />
+                <picture>
+                  <source type="image/avif" srcset="assets/images/news.avif" />
+                  <source type="image/webp" srcset="assets/images/news.webp" />
+                  <img class="media__img" src="assets/images/news.jpg" alt="React" width="960" height="540" loading="lazy" decoding="async" />
+                </picture>
               </figure>
               <h3 class="news-card__title">React</h3>
               <p class="news-card__excerpt">Заплановано вивчення основ React.</p>
