@@ -4,83 +4,117 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Головна сторінка навчального лендінгу: новини, послуги, переваги." />
-    <title>Лабораторна 2 - Головна</title>
+    <title>Лабораторна 4 - Головна</title>
     <link rel="icon" href="assets/images/favicon.ico" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <a class="skip-link" href="#main">Перейти до основного контенту</a>
 
-    <header class="header">
-      <h1 class="header__title">Навчальний лендінг</h1>
-      <nav class="navigation" aria-label="Головна навігація">
-        <ul class="navigation__list">
-          <li class="navigation__item"><a class="navigation__link" href="index.html" aria-current="page">Головна</a></li>
-          <li class="navigation__item"><a class="navigation__link" href="about.html">Про нас</a></li>
-          <li class="navigation__item"><a class="navigation__link" href="contacts.html">Контакти</a></li>
-        </ul>
-      </nav>
-    </header>
+    <div class="layout">
+      <header class="header">
+        <h1 class="header__title">Лабораторна № 4</h1>
+        <nav class="nav" aria-label="Головна навігація">
+          <a class="nav__link" href="index.html" aria-current="page">Головна</a>
+          <a class="nav__link" href="about.html">Про нас</a>
+          <a class="nav__link nav__link--cta" href="contacts.html">Контакти</a>
+        </nav>
+      </header>
 
-    <main class="main" id="main">
-      <article class="article">
-        <h2 class="article__title">Відкрито набір на новий курс веб-розробки</h2>
-        <p class="article__text">Цього семестру стартує практичний курс з HTML, CSS та JavaScript для початківців.</p>
-        <figure class="media article__media media--framed">
-          <img
-            class="media__img"
-            src="assets/images/news.png"
-            alt="Логотип курсу веб-розробки"
-            width="640"
-            loading="lazy"
-            decoding="async"
-          />
-          <figcaption class="media__caption">Зображення до новини: логотип курсу</figcaption>
-        </figure>
-      </article>
+      <aside class="sidenav" aria-label="Додаткова інформація">
+        <section class="sidebar sidebar--links" aria-labelledby="links-title">
+          <h3 class="sidebar__title" id="links-title">Корисні посилання</h3>
+          <ul class="sidebar__list">
+            <li class="sidebar__item"><a class="sidebar__link" href="https://developer.mozilla.org/uk/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+            <li class="sidebar__item"><a class="sidebar__link" href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Validator</a></li>
+          </ul>
+        </section>
 
-      <section class="services" aria-labelledby="services-title">
-        <h3 class="services__title" id="services-title">Наші послуги</h3>
-        <table class="services__table">
-          <thead>
-            <tr class="services__row">
-              <th class="services__header" scope="col">Послуга</th>
-              <th class="services__header" scope="col">Тривалість</th>
-              <th class="services__header" scope="col">Вартість</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr class="services__row">
-              <td class="services__cell">Вступний курс HTML/CSS</td>
-              <td class="services__cell">4 тижні</td>
-              <td class="services__cell">Безкоштовно</td>
-            </tr>
-            <tr class="services__row">
-              <td class="services__cell">Поглиблений курс JavaScript</td>
-              <td class="services__cell">8 тижнів</td>
-              <td class="services__cell">1200 грн</td>
-            </tr>
-            <tr class="services__row">
-              <td class="services__cell">Індивідуальна консультація</td>
-              <td class="services__cell">1 година</td>
-              <td class="services__cell">300 грн</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
-    </main>
+        <section class="sidebar sidebar--values" aria-labelledby="values-title">
+          <h3 class="sidebar__title" id="values-title">Цінності</h3>
+          <ul class="sidebar__list">
+            <li class="sidebar__item">Якість коду та прозорість</li>
+            <li class="sidebar__item">Навчання через практику</li>
+            <li class="sidebar__item">Комунікація та підтримка</li>
+          </ul>
+        </section>
 
-    <aside class="sidebar sidebar--links" aria-labelledby="links-title">
-      <h3 class="sidebar__title" id="links-title">Корисні посилання</h3>
-      <ul class="sidebar__list">
-        <li class="sidebar__item"><a class="sidebar__link" href="https://developer.mozilla.org/uk/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
-        <li class="sidebar__item"><a class="sidebar__link" href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Validator</a></li>
-      </ul>
-    </aside>
+        <section class="sidebar sidebar--social" aria-labelledby="social-title">
+          <h3 class="sidebar__title" id="social-title">Соціальні мережі</h3>
+          <ul class="sidebar__list">
+            <li class="sidebar__item"><a class="sidebar__link" href="#" aria-label="Ми у Facebook">Facebook</a></li>
+            <li class="sidebar__item"><a class="sidebar__link" href="#" aria-label="Ми у Instagram">Instagram</a></li>
+            <li class="sidebar__item"><a class="sidebar__link" href="#" aria-label="Ми у LinkedIn">LinkedIn</a></li>
+          </ul>
+        </section>
+      </aside>
 
-    <footer class="footer">
-      <p class="footer__text">Телефон: 123-456-7891 · Email: nikita@gmail.com</p>
-      <p class="footer__text">Група <span class="footer__group-name">6.1214-пі-1</span> · Студент: Колєснік Н.Є. · 2026</p>
-    </footer>
+      <main class="main" id="main">
+        <section class="news" aria-labelledby="news-title">
+          <h2 class="news__title" id="news-title">Останні новини</h2>
+          <div class="news__list">
+            <article class="news-card">
+              <figure class="media news-card__media">
+                <img class="media__img" src="assets/images/news.png" alt="Фото зі студентського заходу" width="640" loading="lazy" decoding="async" />
+              </figure>
+              <h3 class="news-card__title">Старт навчального веб-проєкту</h3>
+              <p class="news-card__excerpt">Група розпочала роботу над веб-проєктом, який охопить HTML, CSS, JS та React.</p>
+              <div class="news-card__meta">
+                <time class="news-card__date" datetime="2025-09-10">10 вер 2025</time>
+                <a class="news-card__btn" href="#">Читати далі</a>
+              </div>
+            </article>
+
+            <article class="news-card">
+              <figure class="media news-card__media">
+                <img class="media__img" src="assets/images/news.png" alt="Демонстрація пейджінгу на уроці" width="640" loading="lazy" decoding="async" />
+              </figure>
+              <h3 class="news-card__title">Flexbox + Grid: практика</h3>
+              <p class="news-card__excerpt">На четвертій лекції розберемо одновимірний та двовимірний лейаути з практикою.</p>
+              <div class="news-card__meta">
+                <time class="news-card__date" datetime="2025-09-12">12 вер 2025</time>
+                <a class="news-card__btn" href="#">Читати далі</a>
+              </div>
+            </article>
+
+            <article class="news-card">
+              <figure class="media news-card__media">
+                <img class="media__img" src="assets/images/news.png" alt="React" width="640" loading="lazy" decoding="async" />
+              </figure>
+              <h3 class="news-card__title">React</h3>
+              <p class="news-card__excerpt">Заплановано вивчення основ React.</p>
+              <div class="news-card__meta">
+                <time class="news-card__date" datetime="2025-09-15">15 вер 2025</time>
+                <a class="news-card__btn" href="#">Читати далі</a>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__inner">
+          <p class="footer__text">© 2025 Група <span class="footer__group-name">6.1214-пі-1</span></p>
+
+          <address class="footer__contacts" aria-label="Наші контакти">
+            <h3 class="footer__contacts-title">Наші контакти</h3>
+            <ul class="footer__contacts-list">
+              <li class="footer__contacts-item">
+                <span class="footer__label">Email:</span>
+                <a class="footer__link" href="mailto:nikita@gmail.com">nikita@gmail.com</a>
+              </li>
+              <li class="footer__contacts-item">
+                <span class="footer__label">Телефон:</span>
+                <a class="footer__link" href="tel:+380123456789">123-456-7891</a>
+              </li>
+              <li class="footer__contacts-item">
+                <span class="footer__label">Адреса:</span>
+                <span>Запоріжжя, вул. Університетська, 66Б</span>
+              </li>
+            </ul>
+          </address>
+        </div>
+      </footer>
+    </div>
   </body>
 </html>
