@@ -1,6 +1,7 @@
 import handlebars from 'vite-plugin-handlebars'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vite'
+import tailwindcss from '@tailwindcss/vite'
 
 const page = (name) => fileURLToPath(new URL(`./${name}`, import.meta.url))
 
@@ -9,6 +10,7 @@ const page = (name) => fileURLToPath(new URL(`./${name}`, import.meta.url))
 export default defineConfig({
   publicDir: fileURLToPath(new URL('./public', import.meta.url)),
   plugins: [
+    tailwindcss(),
     // HTML-partials: layout, header, aside, footer, head збираються з src/partials
     handlebars({
       partialDirectory: fileURLToPath(new URL('./src/partials', import.meta.url)),
@@ -19,8 +21,8 @@ export default defineConfig({
           '/contacts.html': { pageTitle: 'Контакти', activePage: 'contacts' },
         }
         return {
-          siteName: 'Лабораторна 6',
-          labName: 'Лабораторна № 6',
+          siteName: 'Лабораторна 7',
+          labName: 'Лабораторна № 7',
           studentGroup: '6.1214-пі-1',
           studentEmail: 'nikita@gmail.com',
           ...pages[pagePath],

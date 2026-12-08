@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@source "./partials";
+
+@theme static {
+  --color-brand-500: #002b5c;
+  --color-brand-600: #001f44;
+  --color-brand-100: #e6edf5;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: bold;
+  }
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
