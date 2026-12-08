@@ -1,0 +1,37 @@
+.sidenav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding: var(--space-6) var(--space-4);
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+}
+
+.sidebar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-2);
+  padding: var(--space-4);
+  box-shadow: var(--shadow-1);
+}
+
+.sidebar__title {
+  margin: 0 0 var(--space-3);
+  font-size: 1.1rem;
+  color: var(--brand);
+}
+
+// Елементи всередині секції — flex-колонка, бо працюємо в одному вимірі
+.sidebar__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebar__item {
+  color: var(--fg);
+}
+
+.sidebar__link {
+  color: var(--brand);
+}

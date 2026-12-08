@@ -1,137 +1,59 @@
-<!doctype html>
-<html lang="uk">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Сторінка контактів: форма зворотного зв'язку з валідацією." />
-    <title>Лабораторна 5 - Контакти</title>
-    <link rel="icon" href="assets/images/favicon.ico" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Перейти до основного контенту</a>
+{{#> layout}}
+<h2 class="main__title">Зв'яжіться з нами</h2>
 
-    <div class="layout">
-      <header class="header">
-        <h1 class="header__title">Лабораторна № 5</h1>
-        <nav class="nav" aria-label="Головна навігація">
-          <a class="nav__link" href="index.html">Головна</a>
-          <a class="nav__link" href="about.html">Про нас</a>
-          <a class="nav__link nav__link--cta" href="contacts.html" aria-current="page">Контакти</a>
-        </nav>
-      </header>
+<form class="contact-form" action="#" method="post">
+  <div class="contact-form__item">
+    <label class="contact-form__label" for="name">Ім'я</label>
+    <input
+      class="contact-form__input"
+      type="text"
+      id="name"
+      name="name"
+      placeholder="Іван"
+      required
+      minlength="2"
+      maxlength="50"
+      pattern="[A-Za-zА-Яа-яЄєІіЇїҐґ'\- ]+"
+      title="Від 2 до 50 символів: літери, пробіл, дефіс або апостроф"
+    />
+  </div>
 
-      <aside class="sidenav" aria-label="Додаткова інформація">
-        <section class="sidebar sidebar--links" aria-labelledby="links-title">
-          <h3 class="sidebar__title" id="links-title">Корисні посилання</h3>
-          <ul class="sidebar__list">
-            <li class="sidebar__item"><a class="sidebar__link" href="https://developer.mozilla.org/uk/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
-            <li class="sidebar__item"><a class="sidebar__link" href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Validator</a></li>
-          </ul>
-        </section>
+  <div class="contact-form__item">
+    <label class="contact-form__label" for="email">Email</label>
+    <input
+      class="contact-form__input"
+      type="email"
+      id="email"
+      name="email"
+      placeholder="ivan@example.com"
+      required
+    />
+  </div>
 
-        <section class="sidebar sidebar--values" aria-labelledby="values-title">
-          <h3 class="sidebar__title" id="values-title">Цінності</h3>
-          <ul class="sidebar__list">
-            <li class="sidebar__item">Якість коду та прозорість</li>
-            <li class="sidebar__item">Навчання через практику</li>
-            <li class="sidebar__item">Комунікація та підтримка</li>
-          </ul>
-        </section>
+  <div class="contact-form__item">
+    <label class="contact-form__label" for="phone">Телефон</label>
+    <input
+      class="contact-form__input"
+      type="tel"
+      id="phone"
+      name="phone"
+      placeholder="050-123-4567"
+      pattern="(0|\+380-)(50|63|66|67|68|73|91|92|93|94|95|96|97|98|99)-[0-9]{3}-[0-9]{4}"
+      title="Український номер: 050-123-4567 або +380-50-123-4567"
+    />
+  </div>
 
-        <section class="sidebar sidebar--social" aria-labelledby="social-title">
-          <h3 class="sidebar__title" id="social-title">Соціальні мережі</h3>
-          <ul class="sidebar__list">
-            <li class="sidebar__item"><a class="sidebar__link" href="#" aria-label="Ми у Facebook">Facebook</a></li>
-            <li class="sidebar__item"><a class="sidebar__link" href="#" aria-label="Ми у Instagram">Instagram</a></li>
-            <li class="sidebar__item"><a class="sidebar__link" href="#" aria-label="Ми у LinkedIn">LinkedIn</a></li>
-          </ul>
-        </section>
-      </aside>
+  <div class="contact-form__item">
+    <label class="contact-form__label" for="comment">Повідомлення</label>
+    <textarea
+      class="contact-form__textarea"
+      id="comment"
+      name="comment"
+      rows="5"
+      placeholder="Ваше повідомлення"
+    ></textarea>
+  </div>
 
-      <main class="main" id="main">
-        <h2 class="main__title">Зв'яжіться з нами</h2>
-
-        <form class="contact-form" action="#" method="post">
-          <div class="contact-form__item">
-            <label class="contact-form__label" for="name">Ім'я</label>
-            <input
-              class="contact-form__input"
-              type="text"
-              id="name"
-              name="name"
-              placeholder="Іван"
-              required
-              minlength="2"
-              maxlength="50"
-              pattern="[A-Za-zА-Яа-яЄєІіЇїҐґ'\- ]+"
-              title="Від 2 до 50 символів: літери, пробіл, дефіс або апостроф"
-            />
-          </div>
-
-          <div class="contact-form__item">
-            <label class="contact-form__label" for="email">Email</label>
-            <input
-              class="contact-form__input"
-              type="email"
-              id="email"
-              name="email"
-              placeholder="ivan@example.com"
-              required
-            />
-          </div>
-
-          <div class="contact-form__item">
-            <label class="contact-form__label" for="phone">Телефон</label>
-            <input
-              class="contact-form__input"
-              type="tel"
-              id="phone"
-              name="phone"
-              placeholder="050-123-4567"
-              pattern="(0|\+380-)(50|63|66|67|68|73|91|92|93|94|95|96|97|98|99)-[0-9]{3}-[0-9]{4}"
-              title="Український номер: 050-123-4567 або +380-50-123-4567"
-            />
-          </div>
-
-          <div class="contact-form__item">
-            <label class="contact-form__label" for="comment">Повідомлення</label>
-            <textarea
-              class="contact-form__textarea"
-              id="comment"
-              name="comment"
-              rows="5"
-              placeholder="Ваше повідомлення"
-            ></textarea>
-          </div>
-
-          <button class="contact-form__button" type="submit">Надіслати</button>
-        </form>
-      </main>
-
-      <footer class="footer">
-        <div class="footer__inner">
-          <p class="footer__text">© 2025 Група <span class="footer__group-name">6.1214-пі-1</span></p>
-
-          <address class="footer__contacts" aria-label="Наші контакти">
-            <h3 class="footer__contacts-title">Наші контакти</h3>
-            <ul class="footer__contacts-list">
-              <li class="footer__contacts-item">
-                <span class="footer__label">Email:</span>
-                <a class="footer__link" href="mailto:nikita@gmail.com">nikita@gmail.com</a>
-              </li>
-              <li class="footer__contacts-item">
-                <span class="footer__label">Телефон:</span>
-                <a class="footer__link" href="tel:+380123456789">123-456-7891</a>
-              </li>
-              <li class="footer__contacts-item">
-                <span class="footer__label">Адреса:</span>
-                <span>Запоріжжя, вул. Університетська, 66Б</span>
-              </li>
-            </ul>
-          </address>
-        </div>
-      </footer>
-    </div>
-  </body>
-</html>
+  <button class="contact-form__button" type="submit">Надіслати</button>
+</form>
+{{/layout}}

@@ -1,0 +1,81 @@
+@use '../abstracts' as ui;
+
+.footer {
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  padding: var(--space-6);
+}
+
+// Внутрішній контейнер: сам footer є grid-area, тому grid задаємо всередині
+.footer__inner {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: 1fr;
+  align-items: start;
+  max-width: var(--container);
+  margin: 0 auto;
+}
+
+.footer__text {
+  margin: 0;
+  font-size: 0.95rem;
+  order: 2; // на мобільному текст групи йде після контактів
+}
+
+.footer__group-name {
+  color: var(--brand);
+  font-weight: 700;
+}
+
+.footer__contacts {
+  font-style: normal;
+}
+
+.footer__contacts-title {
+  margin: 0 0 var(--space-3);
+  font-size: 1.05rem;
+  color: var(--brand);
+}
+
+.footer__contacts-list {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.footer__contacts-item {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem var(--space-2);
+  align-items: baseline;
+}
+
+.footer__label {
+  color: var(--fg-muted);
+  white-space: nowrap;
+}
+
+.footer__link {
+  color: var(--brand);
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: underline;
+  }
+}
+
+@include ui.above(ui.$bp-tablet) {
+  .footer__inner {
+    grid-template-columns: 1fr minmax(220px, 1fr);
+  }
+
+  .footer__text {
+    order: initial;
+  }
+}
+
+@include ui.above(ui.$bp-desktop) {
+  .footer__inner {
+    grid-template-columns: 1fr minmax(280px, 1fr);
+  }
+}

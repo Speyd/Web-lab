@@ -1,0 +1,8 @@
+@use 'variables' as *;
+
+// Адаптивність mobile first: міксін приймає мінімальну ширину брейкпоінта
+@mixin above($breakpoint) {
+  @media (min-width: $breakpoint) {
+    @content;
+  }
+}

@@ -1,0 +1,14 @@
+// Точка входу стилів. abstracts підключаємо через @use './abstracts' (він через @forward)
+@use 'abstracts' as *;
+@use 'base/root';
+@use 'base/reset';
+@use 'base/typography';
+@use 'layout/layout';
+@use 'layout/header';
+@use 'layout/sidenav';
+@use 'layout/main';
+@use 'layout/footer';
+@use 'components/news-card';
+@use 'components/media';
+@use 'components/services';
+@use 'components/form';

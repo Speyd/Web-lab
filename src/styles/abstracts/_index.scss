@@ -1,0 +1,3 @@
+// Єдина точка підключення abstracts: @forward збирає їх разом
+@forward 'variables';
+@forward 'mixins';

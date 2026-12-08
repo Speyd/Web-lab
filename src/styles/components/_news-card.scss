@@ -1,0 +1,61 @@
+// Картка новини: flex-колонка, мета притискається до низу
+.news-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-2);
+  overflow: clip;
+  box-shadow: var(--shadow-1);
+}
+
+.news-card__title {
+  margin: var(--space-4) var(--space-4) var(--space-2);
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+
+.news-card__excerpt {
+  margin: 0 var(--space-4);
+  color: var(--fg-muted);
+}
+
+.news-card__meta {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  border-top: 1px solid var(--border);
+}
+
+// У темній темі трохи світліший фон мета-блоку
+@media (prefers-color-scheme: dark) {
+  .news-card__meta {
+    background: color-mix(in srgb, var(--surface) 92%, #fff 8%);
+  }
+}
+
+.news-card__date {
+  color: var(--fg-muted);
+  font-size: 0.95rem;
+}
+
+.news-card__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--brand);
+  color: #fff;
+  border-radius: var(--radius-1);
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    background: var(--brand-600);
+    text-decoration: none;
+  }
+}

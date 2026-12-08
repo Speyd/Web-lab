@@ -1,0 +1,29 @@
+.services__title {
+  margin: 0 0 var(--space-3);
+  font-size: 1.25rem;
+  color: var(--brand);
+}
+
+.services__table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-1);
+  overflow: hidden;
+}
+
+.services__header,
+.services__cell {
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+.services__header {
+  background: #f7f9fb;
+  font-weight: 600;
+}
+
+.services__row:nth-child(even) .services__cell {
+  background: #fbfcfd;
+}

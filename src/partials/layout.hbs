@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    {{> head}}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти до основного контенту</a>
+
+    <div class="layout">
+      {{> header}}
+      {{> aside}}
+
+      <main class="main" id="main">
+        {{> @partial-block}}
+      </main>
+
+      {{> footer}}
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

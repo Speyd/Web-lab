@@ -1,0 +1,45 @@
+@use '../abstracts' as ui;
+
+// CSS-змінні беруться зі SCSS-змінних, щоб значення були в одному місці
+:root {
+  --brand: #{ui.$brand};
+  --brand-600: #{ui.$brand-600};
+  --brand-100: #{ui.$brand-100};
+  --fg: #{ui.$fg};
+  --fg-muted: #{ui.$fg-muted};
+  --bg: #{ui.$bg};
+  --surface: #{ui.$surface};
+  --border: #{ui.$border};
+
+  --container: #{ui.$container};
+  --space-2: #{ui.$space-2};
+  --space-3: #{ui.$space-3};
+  --space-4: #{ui.$space-4};
+  --space-6: #{ui.$space-6};
+  --space-8: #{ui.$space-8};
+
+  --radius-1: #{ui.$radius-1};
+  --radius-2: #{ui.$radius-2};
+  --shadow-1: #{ui.$shadow-1};
+
+  --fs-body: clamp(1rem, 0.94rem + 0.5vw, 1.125rem); // fluid: росте разом з viewport
+  --fs-h2: clamp(1.25rem, 1.05rem + 1.2vw, 1.6rem);
+  --fs-h1: clamp(1.6rem, 1.2rem + 2.2vw, 2.2rem);
+
+  color-scheme: light dark; // нативні елементи (скрол, поля) теж слідують за темою
+}
+
+// Темна тема: вмикається, лише якщо користувач обрав темну тему в системі
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1020;
+    --surface: #101528;
+    --fg: #e7eaf3;
+    --fg-muted: #b7bfd3;
+    --border: #232a3b;
+    --brand: #7fb3ff;
+    --brand-600: #6aa2f0;
+    --brand-100: #17233b;
+    --shadow-1: 0 2px 10px rgba(0, 0, 0, 0.4);
+  }
+}

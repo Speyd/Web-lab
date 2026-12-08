@@ -1,0 +1,26 @@
+// Sass-змінні: використовуються лише на етапі компіляції.
+// CSS-змінні (--var) задаються в base/_root.scss і доступні в браузері під час роботи.
+
+$brand: #002b5c;
+$brand-600: #001f44;
+$brand-100: #e6edf5;
+$fg: #1f2933;
+$fg-muted: #5b6672;
+$bg: #f4f6f8;
+$surface: #ffffff;
+$border: #e2e6ea;
+
+$container: 1200px;
+
+$space-2: 0.5rem;
+$space-3: 0.75rem;
+$space-4: 1rem;
+$space-6: 1.5rem;
+$space-8: 2rem;
+
+$radius-1: 4px;
+$radius-2: 8px;
+$shadow-1: 0 2px 10px rgba(0, 0, 0, 0.06);
+
+$bp-tablet: 640px;
+$bp-desktop: 1024px;

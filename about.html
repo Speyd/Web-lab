@@ -1,94 +1,16 @@
-<!doctype html>
-<html lang="uk">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Сторінка про нас: інформація про навчальний проєкт та команду." />
-    <title>Лабораторна 5 - Про нас</title>
-    <link rel="icon" href="assets/images/favicon.ico" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <a class="skip-link" href="#main">Перейти до основного контенту</a>
+{{#> layout}}
+<article class="about-article">
+  <h2 class="about-article__title">Про нашу команду</h2>
+  <p class="about-article__text">Ми — студенти групи 6.1214-пі-1, які вивчають Web-програмування в межах університетського курсу.</p>
+  <p class="about-article__text">Під час лабораторних робіт ми створюємо та поступово вдосконалюємо власний веб-проєкт.</p>
+</article>
 
-    <div class="layout">
-      <header class="header">
-        <h1 class="header__title">Лабораторна № 5</h1>
-        <nav class="nav" aria-label="Головна навігація">
-          <a class="nav__link" href="index.html">Головна</a>
-          <a class="nav__link" href="about.html" aria-current="page">Про нас</a>
-          <a class="nav__link nav__link--cta" href="contacts.html">Контакти</a>
-        </nav>
-      </header>
-
-      <aside class="sidenav" aria-label="Додаткова інформація">
-        <section class="sidebar sidebar--links" aria-labelledby="links-title">
-          <h3 class="sidebar__title" id="links-title">Корисні посилання</h3>
-          <ul class="sidebar__list">
-            <li class="sidebar__item"><a class="sidebar__link" href="https://developer.mozilla.org/uk/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
-            <li class="sidebar__item"><a class="sidebar__link" href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Validator</a></li>
-          </ul>
-        </section>
-
-        <section class="sidebar sidebar--values" aria-labelledby="values-title">
-          <h3 class="sidebar__title" id="values-title">Цінності</h3>
-          <ul class="sidebar__list">
-            <li class="sidebar__item">Якість коду та прозорість</li>
-            <li class="sidebar__item">Навчання через практику</li>
-            <li class="sidebar__item">Комунікація та підтримка</li>
-          </ul>
-        </section>
-
-        <section class="sidebar sidebar--social" aria-labelledby="social-title">
-          <h3 class="sidebar__title" id="social-title">Соціальні мережі</h3>
-          <ul class="sidebar__list">
-            <li class="sidebar__item"><a class="sidebar__link" href="#" aria-label="Ми у Facebook">Facebook</a></li>
-            <li class="sidebar__item"><a class="sidebar__link" href="#" aria-label="Ми у Instagram">Instagram</a></li>
-            <li class="sidebar__item"><a class="sidebar__link" href="#" aria-label="Ми у LinkedIn">LinkedIn</a></li>
-          </ul>
-        </section>
-      </aside>
-
-      <main class="main" id="main">
-        <article class="about-article">
-          <h2 class="about-article__title">Про нашу команду</h2>
-          <p class="about-article__text">Ми — студенти групи 6.1214-пі-1, які вивчають Web-програмування в межах університетського курсу.</p>
-          <p class="about-article__text">Під час лабораторних робіт ми створюємо та поступово вдосконалюємо власний веб-проєкт.</p>
-        </article>
-
-        <section class="skills" aria-labelledby="skills-title">
-          <h3 class="skills__title" id="skills-title">Наші навички</h3>
-          <ul class="skills__list">
-            <li class="skills__item">HTML, семантика, доступність</li>
-            <li class="skills__item">CSS, адаптивна верстка</li>
-            <li class="skills__item">JavaScript, робота з DOM</li>
-          </ul>
-        </section>
-      </main>
-
-      <footer class="footer">
-        <div class="footer__inner">
-          <p class="footer__text">© 2025 Група <span class="footer__group-name">6.1214-пі-1</span></p>
-
-          <address class="footer__contacts" aria-label="Наші контакти">
-            <h3 class="footer__contacts-title">Наші контакти</h3>
-            <ul class="footer__contacts-list">
-              <li class="footer__contacts-item">
-                <span class="footer__label">Email:</span>
-                <a class="footer__link" href="mailto:nikita@gmail.com">nikita@gmail.com</a>
-              </li>
-              <li class="footer__contacts-item">
-                <span class="footer__label">Телефон:</span>
-                <a class="footer__link" href="tel:+380123456789">123-456-7891</a>
-              </li>
-              <li class="footer__contacts-item">
-                <span class="footer__label">Адреса:</span>
-                <span>Запоріжжя, вул. Університетська, 66Б</span>
-              </li>
-            </ul>
-          </address>
-        </div>
-      </footer>
-    </div>
-  </body>
-</html>
+<section class="skills" aria-labelledby="skills-title">
+  <h3 class="skills__title" id="skills-title">Наші навички</h3>
+  <ul class="skills__list">
+    <li class="skills__item">HTML, семантика, доступність</li>
+    <li class="skills__item">CSS, адаптивна верстка</li>
+    <li class="skills__item">JavaScript, робота з DOM</li>
+  </ul>
+</section>
+{{/layout}}

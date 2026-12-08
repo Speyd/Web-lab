@@ -1,0 +1,23 @@
+// Базові правила для тегів: посилання, skip-link, фокус
+a {
+  color: var(--brand);
+  text-decoration: none;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: underline;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+
+  &:focus {
+    left: 1rem;
+    top: 1rem;
+    background: var(--surface);
+    padding: var(--space-2) var(--space-3);
+    z-index: 10;
+  }
+}
