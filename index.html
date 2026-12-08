@@ -1,13 +1,102 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>web_lab_1</title>
+    <meta name="description" content="Головна сторінка навчального лендінгу: новини, послуги, переваги." />
+    <title>Лабораторна 2 - Головна</title>
+    <link rel="icon" href="assets/images/favicon.ico" />
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
+    <a class="skip-link" href="#main">Перейти до основного контенту</a>
+
+    <header class="site-header">
+      <h1>Навчальний лендінг</h1>
+      <nav aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Головна</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <article class="news">
+        <header class="news-header">
+          <h2>Відкрито набір на новий курс веб-розробки</h2>
+          <p>Цього семестру стартує практичний курс з HTML, CSS та JavaScript для початківців.</p>
+        </header>
+        <figure>
+          <img class="news-image" src="assets/images/news.png" alt="Логотип курсу веб-розробки" width="170" height="179" />
+          <figcaption class="news-caption">Зображення до новини: логотип курсу</figcaption>
+        </figure>
+      </article>
+
+      <section class="advantages" aria-labelledby="advantages-title">
+        <h3 id="advantages-title">Наші переваги</h3>
+        <ul>
+          <li>Практичні заняття з першого тижня</li>
+          <li>Індивідуальна перевірка кожної роботи</li>
+          <li>Доступ до матеріалів у будь-який час</li>
+        </ul>
+      </section>
+
+      <section class="services" aria-labelledby="services-title">
+        <h3 id="services-title">Наші послуги</h3>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Послуга</th>
+              <th scope="col">Тривалість</th>
+              <th scope="col">Вартість</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Вступний курс HTML/CSS</td>
+              <td>4 тижні</td>
+              <td>Безкоштовно</td>
+            </tr>
+            <tr>
+              <td>Поглиблений курс JavaScript</td>
+              <td>8 тижнів</td>
+              <td>1200 грн</td>
+            </tr>
+            <tr>
+              <td>Індивідуальна консультація</td>
+              <td>1 година</td>
+              <td>300 грн</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="contacts-preview" aria-labelledby="contacts-title">
+        <h3 id="contacts-title">Наші контакти</h3>
+        <p>Телефон: 050-123-4567</p>
+        <p>Email: info@example.com</p>
+      </section>
+    </main>
+
+    <aside class="useful-links" aria-labelledby="links-title">
+      <h3 id="links-title">Корисні посилання</h3>
+      <ul>
+        <li><a href="https://developer.mozilla.org/uk/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a></li>
+        <li><a href="https://validator.w3.org/" target="_blank" rel="noopener noreferrer">W3C Validator</a></li>
+      </ul>
+    </aside>
+
+    <aside class="social" aria-labelledby="social-title">
+      <h3 id="social-title">Ми в соцмережах</h3>
+      <ul>
+        <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://t.me/" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+      </ul>
+    </aside>
+
+    <footer class="site-footer">
+      <p>Група ХХ-00 · Студент: Прізвище І.Б. · 2026</p>
+    </footer>
   </body>
 </html>

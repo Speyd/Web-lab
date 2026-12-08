@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Сторінка контактів: форма зворотного зв'язку з валідацією." />
+    <title>Лабораторна 2 - Контакти</title>
+    <link rel="icon" href="assets/images/favicon.ico" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти до основного контенту</a>
+
+    <header class="site-header">
+      <h1>Навчальний лендінг</h1>
+      <nav aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html">Про нас</a></li>
+          <li><a href="contacts.html" aria-current="page">Контакти</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="contact-form" aria-labelledby="form-title">
+        <h2 id="form-title">Напишіть нам</h2>
+        <form action="#" method="post">
+          <div class="form-row">
+            <label for="name">Ім'я</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Іван"
+              required
+              minlength="2"
+              maxlength="50"
+              pattern="[A-Za-zА-Яа-яЄєІіЇїҐґ'\- ]+"
+              title="Від 2 до 50 символів: літери, пробіл, дефіс або апостроф"
+            />
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="ivan@example.com"
+              required
+            />
+          </div>
+
+          <div class="form-row">
+            <label for="phone">Телефон</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="050-123-4567"
+              pattern="(050|063|066|067|068|073|091|092|093|094|095|096|097|098|099)-[0-9]{3}-[0-9]{4}"
+              title="Український номер у форматі XXX-XXX-XXXX, наприклад 050-123-4567"
+            />
+          </div>
+
+          <div class="form-row">
+            <label for="comment">Коментар</label>
+            <textarea
+              id="comment"
+              name="comment"
+              rows="5"
+              placeholder="Ваше повідомлення"
+            ></textarea>
+          </div>
+
+          <button type="submit">Надіслати</button>
+        </form>
+      </section>
+
+      <section class="contacts-info" aria-labelledby="info-title">
+        <h3 id="info-title">Наші контакти</h3>
+        <p>Телефон: 050-123-4567</p>
+        <p>Email: info@example.com</p>
+      </section>
+    </main>
+
+    <aside class="social" aria-labelledby="social-title">
+      <h3 id="social-title">Ми в соцмережах</h3>
+      <ul>
+        <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://t.me/" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+      </ul>
+    </aside>
+
+    <footer class="site-footer">
+      <p>Група ХХ-00 · Студент: Прізвище І.Б. · 2026</p>
+    </footer>
+  </body>
+</html>
